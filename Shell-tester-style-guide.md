@@ -1,4 +1,4 @@
-# Shell Style Guide - 
+# Shell Style Guide
 This is a style guide to explain how to add contributions to this repository, an unified the convention on how files show be named, saved, formatted and described.
 
 ## Table of contents
