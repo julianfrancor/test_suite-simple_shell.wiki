@@ -1,4 +1,4 @@
-# Shell Style Guide - Holberton School (Cohort_11/Med)
+# Shell Style Guide - 
 This is a style guide to explain how to add contributions to this repository, an unified the convention on how files show be named, saved, formatted and described.
 
 ## Table of contents
@@ -15,7 +15,7 @@ You should follow the next convention:
   
  1. `<#ofthetaskyouaretesting>` is the number of the task you are testing of [Holberberton School - Simple_Shell project](https://intranet.hbtn.io/projects/235)  This number should be of two digits `(01, 02, ..., 11, 15, 18)`.
  
- 2. `-<title>` is the name of the feature you are testing, for example if you are testing that the Shell can handle the comments #, just type something that according to that.
+ 2. `-<title>` is the name of the feature you are testing, for example, if you are testing that the Shell can handle the comments #, just type something that according to that.
  
  ## Saving guidelines
  
@@ -31,4 +31,8 @@ According to the example [example](https://github.com/holbertonschool/0x15.c/blo
  4. Then remove temporary files created.
  5. Create a pseudo-random file Run the command.
  6. Let the program sleep for a few seconds Check for the matching or unmatching.
- 7. Display the results, print_ok TEST_PASSED or print_ok TEST_FAILED Remove the temporary file created in step 5
+ 7. Display the results, print_ok TEST_PASSED or print_ok TEST_FAILED Remove the temporary file created in step 5.
+
+## Authors
+
+Cohort_11 - Holberton School (Med/COL)
